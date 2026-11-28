@@ -1,0 +1,18 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "layoutgen.auto-deco",
+	"name": "Layout Generator & Auto Deco",
+	"version": "v1.0.0",
+	"developer": "You",
+	"description": "Answer a few questions to generate a playable layout, then auto-decorate it from any theme.",
+	"tags": ["editor", "utility", "offline"],
+	"dependencies": {
+		"geode.node-ids": {
+			"version": ">=v1.24.0",
+			"required": false
+		}
+	}
+}
