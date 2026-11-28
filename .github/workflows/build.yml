@@ -17,6 +17,8 @@ jobs:
       - name: Build the mod
         uses: geode-sdk/build-geode-mod@main
         id: build
+        with:
+          path: LayoutAutoDeco
 
       - name: Upload the .geode file
         uses: actions/upload-artifact@v7
